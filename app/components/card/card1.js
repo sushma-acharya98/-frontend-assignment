@@ -11,12 +11,8 @@ const cardOne = () => {
 
   const hoverCards = [
     {
-      text: "Clarity unlocked — stickers, sips, and skills all in one go!",
-      image: "/images/person.png",
-    },
-    {
-      text: "Explore guided learning paths with ease.",
-      image: "/images/person.png",
+      text: "Clarity unlocked—stickers, sips, and skills all in one go!",
+      image: "/images/card1-person.png",
     },
   ];
 
@@ -50,8 +46,8 @@ const cardOne = () => {
       >
         <Image
           src={firstCard.image}
-          width={258}
-          height={339}
+          width={322}
+          height={403}
           alt="Card1 image"
           loading="lazy"
           className="absolute left-[-49px] bottom-[-60px] float"
@@ -78,13 +74,16 @@ const cardOne = () => {
             : "translate-x-0 opacity-0 pointer-events-none"
         }`}
         style={{
-          borderRadius: "28px",
+          borderRadius: "30px",
         }}
       >
-        <img
+        <Image
           src={hoverCards[index].image}
-          alt="person"
-          className="absolute bottom-0 left-6 w-[220px]"
+          width={352}
+          height={323}
+          alt="Card1 hover image"
+          loading="lazy"
+          className="absolute bottom-0 left-0"
         />
 
         <div className="ml-[240px] text-white font-semibold text-lg max-w-xs">

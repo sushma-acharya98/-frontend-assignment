@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const cardOne = () => {
     const thirdCard = {
-        image: "/images/card-1.svg",
+        image: "/images/card-3.svg",
     };
 
     return (
@@ -14,8 +14,8 @@ const cardOne = () => {
             >
                 <Image
                 src={thirdCard.image}
-                width={258}
-                height={339}
+                width={372}
+                height={307}
                 alt="Card1 image"
                 loading="lazy"
                 className="absolute left-[-49px] bottom-[-60px] float"
