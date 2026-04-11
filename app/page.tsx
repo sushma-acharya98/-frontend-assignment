@@ -1,22 +1,41 @@
 import Link from "next/link";
 
 export default function Home() {
-  return (
-      <main className="flex min-h-screen flex-col items-center justify-between p-24">
-        <div className="intro flex flex-col items-center justify-center">
-          <h1 className="text-3xl font-bold mb-10">Virit Assessment</h1>
-          <div className="flex gap-6">
-            <Link href="/task-one">
-              <button className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Task1-UI</button>
-            </Link>
-            <Link href="/task-two">
-              <button className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Task2-UI</button>
-            </Link>
-            <Link href="/user-dashboard">
-              <button className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Task3 - User Dashboard</button>
-            </Link>
-          </div>
-        </div>
-      </main>
-  );
+	return (
+		<main className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 p-6">
+			<div className="bg-white shadow-2xl rounded-2xl p-10 max-w-xl w-full text-center">
+				<h1 className="text-4xl font-extrabold text-gray-800 mb-8">
+				Virit Assessment
+				</h1>
+				<div className="grid gap-6">
+					<Link href="/task-one">
+						<div className="group cursor-pointer rounded-xl p-6 bg-gradient-to-r from-blue-500 to-blue-700 text-white shadow-lg hover:shadow-2xl transform hover:-translate-y-1 transition-all duration-300">
+							<h2 className="text-xl font-semibold">Task 1</h2>
+							<p className="text-sm opacity-80 group-hover:opacity-100">
+								UI Design Task
+							</p>
+						</div>
+					</Link>
+
+					<Link href="/task-two">
+						<div className="group cursor-pointer rounded-xl p-6 bg-gradient-to-r from-purple-500 to-indigo-600 text-white shadow-lg hover:shadow-2xl transform hover:-translate-y-1 transition-all duration-300">
+							<h2 className="text-xl font-semibold">Task 2</h2>
+							<p className="text-sm opacity-80 group-hover:opacity-100">
+								UI Implementation
+							</p>
+						</div>
+					</Link>
+
+					<Link href="/user-dashboard">
+						<div className="group cursor-pointer rounded-xl p-6 bg-gradient-to-r from-green-500 to-emerald-600 text-white shadow-lg hover:shadow-2xl transform hover:-translate-y-1 transition-all duration-300">
+							<h2 className="text-xl font-semibold">Task 3</h2>
+							<p className="text-sm opacity-80 group-hover:opacity-100">
+								User Dashboard
+							</p>
+						</div>
+					</Link>
+				</div>
+			</div>
+		</main>
+	);
 }

@@ -1,68 +1,39 @@
 "use client"
 
-const costData = [
-    {
-        title: "Start with Clarity",
-        subtitle: "Step into a better learning path.",
-        description:
-        "Overwhelmed by too many learning options? SkillShikshya provides a clear, curated roadmap from the start. Whether you're a beginner or upskilling, we have a path tailored to your growth.",
-        bgColor: "#ef4444",
-    },
-    {
-        title: "Learn by Doing",
-        subtitle: "Practical skills, real projects.",
-        description:
-        "Theory is great, but action is better. At SkillShikshya, you learn by doing. Hands-on projects and real-world scenarios help you build, break, and create—leading to true mastery.",
-        bgColor: "#0f766e",
-    },
-    {
-        title: "Get Mentored",
-        subtitle: "You’re not learning alone.",
-        description:
-        "Stuck or need feedback? SkillShikshya’s community of mentors and learners has your back with live support, interactive discussions, and expert insights. You’re never on your own.",
-        bgColor: "#7c3aed",
-    },
-    {
-        title: "Achieve & Showcase",
-        subtitle: "Build portfolio, get job-ready.",
-        description:
-        "Your journey ends with achievement. Each completed project builds a portfolio showcasing your skills and job readiness, bringing you closer to that dream job, promotion, or your own venture.",
-        bgColor: "#a16207",
-    },
-    ];
+import Card1 from "./../components/card/card1";
+import Card2 from "./../components/card/card2";
+import Card3 from "./../components/card/card3";
+import Card4 from "./../components/card/card4";
 
-    const TaskOne = () => {
+const topData = {
+    subtitle: "Your SkillShikshya Journey",
+    title : {
+        one: "Step In.",
+        two: "Skill Up.",
+        three: "Stand Out."
+    }
+}
+
+const taskOne = () => {
     return (
-        <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow p-8">
-        <p className="text-sm text-gray-500">Your SkillShikshya Journey</p>
+        <>
+            <div className="max-w-[1213] mx-auto bg-white pt-20">
+                <p className="text-sm text-gray-500">{topData.subtitle}</p>
+                <h1 className="mt-2 text-3xl font-bold leading-snug">
+                    <span className="text-green-600">{topData.title.one}</span>
+                    <span className="text-green-600">{topData.title.two}</span>
+                    <span className="text-gray-900">{topData.title.three}</span> 🚀
+                </h1>
 
-        <h1 className="mt-2 text-3xl font-bold leading-snug">
-            <span className="text-green-600">Step In.</span>{" "}
-            <span className="text-green-600">Skill Up.</span>{" "}
-            <span className="text-gray-900">Stand Out.</span> 🚀
-        </h1>
-
-        <div className="mt-8 grid gap-5 sm:grid-cols-2">
-            {costData.map((item, index) => (
-            <div
-                key={index}
-                className="rounded-xl text-white p-5"
-                style={{ backgroundColor: item.bgColor }}
-            >
-                <h3 className="font-semibold text-lg">{item.title}</h3>
-
-                <p className="text-sm mt-1 opacity-90">
-                {item.subtitle}
-                </p>
-
-                <p className="text-sm mt-3 leading-relaxed opacity-80">
-                {item.description}
-                </p>
+                <div className="mt-8 grid gap-5 sm:grid-cols-2">
+                    <Card1 />
+                    <Card2 />
+                    <Card3 />
+                    <Card4 />
+                </div>
             </div>
-            ))}
-        </div>
-        </div>
-    );
-};
+        </>
+    )
+}
 
-export default TaskOne;
+export default taskOne
