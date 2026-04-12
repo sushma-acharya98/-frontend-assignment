@@ -40,3 +40,25 @@ body {
 .float {
   animation: floatY 2s ease-in-out infinite;
 }
+
+.arrow-wrapper {
+  display: inline-flex;
+}
+
+.all_button .arrow-wrapper {
+  animation: moveArrow 0.9s ease-in-out infinite;
+}
+
+@keyframes moveArrow {
+  0% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(8px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
