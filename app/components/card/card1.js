@@ -50,17 +50,17 @@ const cardOne = () => {
           height={403}
           alt="Card1 image"
           loading="lazy"
-          className="absolute left-[-49px] bottom-[-60px] float"
+          className="absolute left-[-100px] bottom-[-80px] float"
         />
 
         <div>
-          <h2 className="text-white text-[32px] leading-[1.2] font-bold mb-[10px]">
+          <h2 className="text-white text-right text-[32px] leading-[1.2] font-bold mb-[10px]">
             Start with Clarity
           </h2>
-          <p className="text-white text-[24px] leading-[1.2] font-medium mb-[32px]">
+          <p className="text-white text-right text-[24px] leading-[1.2] font-medium mb-[32px]">
             Step into a better learning path.
           </p>
-          <p className="text-white text-[18px] leading-[1.2] max-w-md">
+          <p className="text-white text-right text-[18px] leading-[1.2] max-w-md">
             Overwhelmed by too many learning options? SkillShikshya provides a
             clear, curated roadmap from the start.
           </p>
@@ -68,7 +68,7 @@ const cardOne = () => {
       </div>
 
       <div
-        className={`absolute inset-0 bg-[#F45B5B] p-6 transition-all duration-500 flex items-center ${
+        className={`absolute inset-0 bg-[#F45B5B] p-6 pt-[56px] transition-all duration-500 flex items-start justify-end ${
           hovered || !isFirstSlide
             ? "translate-x-0 opacity-100 z-20"
             : "translate-x-0 opacity-0 pointer-events-none"
@@ -86,15 +86,29 @@ const cardOne = () => {
           className="absolute bottom-0 left-0"
         />
 
-        <div className="ml-[240px] text-white font-semibold text-lg max-w-xs">
+        <div className="w-[240px] text-[20px] text-white font-bold max-w-xs">
           {hoverCards[index].text}
         </div>
 
-        <div className="absolute top-6 left-[200px] bg-white text-orange-500 px-3 py-1 rounded-full text-xs font-bold rotate-[-15deg]">
-          WOW
+        <div className="absolute top-[24px] left-[67px]">
+          <Image
+            src="/images/wow-image.png"
+            width={105}
+            height={105}
+            alt="wow image"
+            loading="lazy"
+            className=""
+          />
         </div>
-        <div className="absolute bottom-6 right-24 bg-white text-orange-500 px-3 py-1 rounded-full text-xs font-bold rotate-[10deg]">
-          WOW
+        <div className="absolute bottom-6 right-24">
+          <Image
+            src="/images/wow-image2.png"
+            width={122}
+            height={122}
+            alt="wow image2"
+            loading="lazy"
+            className=""
+          />
         </div>
 
         {hasMultiple && (

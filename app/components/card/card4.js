@@ -10,7 +10,7 @@ const cardFour = () => {
         className="relative w-[592px] h-[341px]"
         >
             <div
-                className={`absolute inset-0 bg-[#A88964] rounded-[30px] p-[35px] pt-[58px] pb-[58px] pr-[206px] flex items-center gap-6 transition-all duration-500`}
+                className={`absolute inset-0 bg-[#A88964] rounded-[30px] p-[35px] pt-[58px] pb-[58px] pr-[198px] flex items-center gap-6 transition-all duration-500`}
             >
                 <Image
                 src={fourthCard.image}

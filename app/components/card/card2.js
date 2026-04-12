@@ -20,6 +20,11 @@ const cardTwo = () => {
         },
     ];
 
+    const arrowButton = {
+        prev: "/images/prev-arrow.svg",
+        next: "/images/next-arrow.svg",
+    }
+
     const hasMultiple = hoverCards2.length > 1;
     const isFirstSlide = index === 0;
 
@@ -54,7 +59,7 @@ const cardTwo = () => {
                     height={431}
                     alt="Card1 image"
                     loading="lazy"
-                    className="absolute right-[-49px] bottom-[-60px] float"
+                    className="absolute right-[-6px] bottom-[-110px] float"
                 />
 
                 <div>
@@ -71,7 +76,7 @@ const cardTwo = () => {
             </div>
 
             <div
-                className={`absolute inset-0 bg-[#5492A0] p-6 transition-all duration-500 flex items-center ${
+                className={`absolute inset-0 bg-[#5492A0] p-6 transition-all duration-500 flex items-start justify-start w-full ${
                 hovered || !isFirstSlide
                     ? "translate-x-0 opacity-100 z-20"
                     : "translate-x-0 opacity-0 pointer-events-none"
@@ -80,13 +85,13 @@ const cardTwo = () => {
                 borderRadius: "30px",
                 }}
             >
-                <div className="ml-[240px] text-white font-semibold text-lg max-w-xs">
+                <div className="text-white font-bold text-[20px] max-w-xs">
                 {hoverCards2[index].text}
                 </div>
                 <Image
                     src={hoverCards2[index].image}
-                    width={530}
-                    height={303}
+                    width={572}
+                    height={329}
                     alt="Card1 hover image"
                     loading="lazy"
                     className="absolute bottom-0 left-0"
@@ -97,25 +102,39 @@ const cardTwo = () => {
                     <button
                         onClick={prev}
                         disabled={index === 0}
-                        className={`absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full shadow flex items-center justify-center cursor-pointer ${
+                        className={`absolute left-[-30px] bg-white top-1/2 -translate-y-1/2 w-[106px] h-[106px] rounded-full flex items-center justify-end cursor-pointer ${
                             index === 0
-                            ? "bg-gray-200 text-gray-400 cursor-not-allowed"
+                            ? "text-gray-400 cursor-not-allowed"
                             : "bg-white text-black"
                         }`}
                     >
-                    ←
+                    <Image
+                        src={arrowButton.prev}
+                        width={75}
+                        height={88}
+                        alt=""
+                        loading="lazy"
+                        className=""
+                    />
                     </button>
 
                     <button
                         onClick={next}
                         disabled={index === hoverCards2.length - 1}
-                        className={`absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full shadow flex items-center justify-center cursor-pointer ${
+                        className={`absolute right-[-30px] top-1/2 bg-white -translate-y-1/2 w-[106px] h-[106px] rounded-full flex items-center justify-center cursor-pointer ${
                             index === hoverCards2.length - 1
-                            ? "bg-gray-200 text-gray-400 cursor-not-allowed"
+                            ? "text-gray-400 cursor-not-allowed"
                             : "bg-white text-black"
                         }`}
                     >
-                    →
+                    <Image
+                        src={arrowButton.next}
+                        width={75}
+                        height={88}
+                        alt=""
+                        loading="lazy"
+                        className=""
+                    />
                     </button>
                 </>
                 )}
